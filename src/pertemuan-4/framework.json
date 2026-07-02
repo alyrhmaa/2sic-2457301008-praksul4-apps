@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "React",
+    "description": "A JavaScript library for building user interfaces.",
+    "details": {
+      "developer": "Meta",
+      "releaseYear": 2013,
+      "officialWebsite": "https://react.dev"
+    },
+    "tags": ["JavaScript", "Library", "UI"]
+  },
+  {
+    "id": 2,
+    "name": "Vue",
+    "description": "The Progressive JavaScript Framework.",
+    "details": {
+      "developer": "Evan You",
+      "releaseYear": 2014,
+      "officialWebsite": "https://vuejs.org"
+    },
+    "tags": ["JavaScript", "Framework", "Reactive"]
+  },
+  {
+    "id": 3,
+    "name": "Angular",
+    "description": "One framework. Mobile & desktop.",
+    "details": {
+      "developer": "Google",
+      "releaseYear": 2010,
+      "officialWebsite": "https://angular.io"
+    },
+    "tags": ["JavaScript", "Framework", "TypeScript"]
+  }
+]
